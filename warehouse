@@ -1,0 +1,94 @@
+{
+  "basics": {
+    "name": "Harish Balasubramani",
+    "label": "Warehouse Operative",
+    "email": "hari.stockvice@gmail.com",
+    "phone": "+44 7423 134945",
+    "location": {
+      "city": "Sheffield"
+    },
+    "summary": "Reliable and hardworking Warehouse Operative with experience working in the Blackline department at Sports Direct under Frasers Group. Skilled in picking, packing, scanning, sorting, stock handling, and maintaining warehouse productivity targets in a fast-paced environment. Strong teamwork, communication, and health & safety awareness."
+  },
+
+  "skills": [
+    {
+      "keywords": [
+        "Picking & Packing",
+        "Stock Handling",
+        "RF Scanners",
+        "Order Processing",
+        "Inventory Control"
+      ]
+    },
+    {
+      "keywords": [
+        "Warehouse Operations",
+        "Loading & Unloading",
+        "Manual Handling",
+        "Quality Checking"
+      ]
+    },
+    {
+      "keywords": [
+        "Teamwork",
+        "Communication",
+        "Problem Solving",
+        "Time Management"
+      ]
+    },
+    {
+      "keywords": [
+        "Health & Safety",
+        "Fast-Paced Environment",
+        "Attention to Detail"
+      ]
+    }
+  ],
+
+  "work": [
+    {
+      "name": "Frasers Group",
+      "position": "Warehouse Operative – Blackline Department",
+      "startDate": "2024-10",
+      "endDate": "2026-04",
+      "summary": "Worked in the Blackline department at Sports Direct, supporting daily warehouse operations including picking, packing, scanning, sorting, and dispatching stock while maintaining accuracy and productivity targets.",
+      "highlights": [
+        "Handled inbound and outbound stock operations using warehouse scanning systems.",
+        "Maintained productivity and accuracy in a fast-paced warehouse environment.",
+        "Followed company health & safety procedures and warehouse standards.",
+        "Collaborated with team members to meet daily operational targets and deadlines."
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "institution": "Sheffield Hallam University",
+      "location": "Sheffield, United Kingdom",
+      "studyType": "MSc",
+      "area": "Global Financial Trading",
+      "startDate": "2024-01",
+      "endDate": "2025-05"
+    },
+    {
+      "institution": "Kalinga University",
+      "location": "Raipur, India",
+      "studyType": "BEng",
+      "area": "Mechanical Engineering",
+      "startDate": "2017-07",
+      "endDate": "2021-08"
+    }
+  ],
+
+  "certificates": [
+    {
+      "name": "Bloomberg Market Concepts (BMC)"
+    },
+    {
+      "name": "Python Programming – Besant Technologies"
+    },
+    {
+      "name": "NCFM Technical Analyst – NSE India"
+    }
+  ]
+}
